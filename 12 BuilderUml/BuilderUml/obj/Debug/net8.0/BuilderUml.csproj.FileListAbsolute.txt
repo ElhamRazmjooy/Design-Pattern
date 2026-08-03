@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\BuilderUml\BuilderUml\bin\Debug\net8.0\BuilderUml.exe
+D:\Project\New folder (2)\BuilderUml\BuilderUml\bin\Debug\net8.0\BuilderUml.deps.json
+D:\Project\New folder (2)\BuilderUml\BuilderUml\bin\Debug\net8.0\BuilderUml.runtimeconfig.json
+D:\Project\New folder (2)\BuilderUml\BuilderUml\bin\Debug\net8.0\BuilderUml.dll
+D:\Project\New folder (2)\BuilderUml\BuilderUml\bin\Debug\net8.0\BuilderUml.pdb
+D:\Project\New folder (2)\BuilderUml\BuilderUml\obj\Debug\net8.0\BuilderUml.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\BuilderUml\BuilderUml\obj\Debug\net8.0\BuilderUml.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\BuilderUml\BuilderUml\obj\Debug\net8.0\BuilderUml.AssemblyInfo.cs
+D:\Project\New folder (2)\BuilderUml\BuilderUml\obj\Debug\net8.0\BuilderUml.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\BuilderUml\BuilderUml\obj\Debug\net8.0\BuilderUml.dll
+D:\Project\New folder (2)\BuilderUml\BuilderUml\obj\Debug\net8.0\refint\BuilderUml.dll
+D:\Project\New folder (2)\BuilderUml\BuilderUml\obj\Debug\net8.0\BuilderUml.pdb
+D:\Project\New folder (2)\BuilderUml\BuilderUml\obj\Debug\net8.0\BuilderUml.genruntimeconfig.cache
+D:\Project\New folder (2)\BuilderUml\BuilderUml\obj\Debug\net8.0\ref\BuilderUml.dll

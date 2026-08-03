@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\MementoUml\MementoUml\bin\Debug\net8.0\MementoUml.exe
+D:\Project\New folder (2)\MementoUml\MementoUml\bin\Debug\net8.0\MementoUml.deps.json
+D:\Project\New folder (2)\MementoUml\MementoUml\bin\Debug\net8.0\MementoUml.runtimeconfig.json
+D:\Project\New folder (2)\MementoUml\MementoUml\bin\Debug\net8.0\MementoUml.dll
+D:\Project\New folder (2)\MementoUml\MementoUml\bin\Debug\net8.0\MementoUml.pdb
+D:\Project\New folder (2)\MementoUml\MementoUml\obj\Debug\net8.0\MementoUml.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\MementoUml\MementoUml\obj\Debug\net8.0\MementoUml.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\MementoUml\MementoUml\obj\Debug\net8.0\MementoUml.AssemblyInfo.cs
+D:\Project\New folder (2)\MementoUml\MementoUml\obj\Debug\net8.0\MementoUml.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\MementoUml\MementoUml\obj\Debug\net8.0\MementoUml.dll
+D:\Project\New folder (2)\MementoUml\MementoUml\obj\Debug\net8.0\refint\MementoUml.dll
+D:\Project\New folder (2)\MementoUml\MementoUml\obj\Debug\net8.0\MementoUml.pdb
+D:\Project\New folder (2)\MementoUml\MementoUml\obj\Debug\net8.0\MementoUml.genruntimeconfig.cache
+D:\Project\New folder (2)\MementoUml\MementoUml\obj\Debug\net8.0\ref\MementoUml.dll

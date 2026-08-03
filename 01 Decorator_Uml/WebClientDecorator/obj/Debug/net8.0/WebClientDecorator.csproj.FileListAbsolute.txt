@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\Decorator_Uml\WebClientDecorator\bin\Debug\net8.0\WebClientDecorator.exe
+D:\Project\New folder (2)\Decorator_Uml\WebClientDecorator\bin\Debug\net8.0\WebClientDecorator.deps.json
+D:\Project\New folder (2)\Decorator_Uml\WebClientDecorator\bin\Debug\net8.0\WebClientDecorator.runtimeconfig.json
+D:\Project\New folder (2)\Decorator_Uml\WebClientDecorator\bin\Debug\net8.0\WebClientDecorator.dll
+D:\Project\New folder (2)\Decorator_Uml\WebClientDecorator\bin\Debug\net8.0\WebClientDecorator.pdb
+D:\Project\New folder (2)\Decorator_Uml\WebClientDecorator\obj\Debug\net8.0\WebClientDecorator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\Decorator_Uml\WebClientDecorator\obj\Debug\net8.0\WebClientDecorator.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\Decorator_Uml\WebClientDecorator\obj\Debug\net8.0\WebClientDecorator.AssemblyInfo.cs
+D:\Project\New folder (2)\Decorator_Uml\WebClientDecorator\obj\Debug\net8.0\WebClientDecorator.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\Decorator_Uml\WebClientDecorator\obj\Debug\net8.0\WebClientDecorator.dll
+D:\Project\New folder (2)\Decorator_Uml\WebClientDecorator\obj\Debug\net8.0\refint\WebClientDecorator.dll
+D:\Project\New folder (2)\Decorator_Uml\WebClientDecorator\obj\Debug\net8.0\WebClientDecorator.pdb
+D:\Project\New folder (2)\Decorator_Uml\WebClientDecorator\obj\Debug\net8.0\WebClientDecorator.genruntimeconfig.cache
+D:\Project\New folder (2)\Decorator_Uml\WebClientDecorator\obj\Debug\net8.0\ref\WebClientDecorator.dll

@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\StrategyUml\StrategyUml\bin\Debug\net8.0\StrategyUml.exe
+D:\Project\New folder (2)\StrategyUml\StrategyUml\bin\Debug\net8.0\StrategyUml.deps.json
+D:\Project\New folder (2)\StrategyUml\StrategyUml\bin\Debug\net8.0\StrategyUml.runtimeconfig.json
+D:\Project\New folder (2)\StrategyUml\StrategyUml\bin\Debug\net8.0\StrategyUml.dll
+D:\Project\New folder (2)\StrategyUml\StrategyUml\bin\Debug\net8.0\StrategyUml.pdb
+D:\Project\New folder (2)\StrategyUml\StrategyUml\obj\Debug\net8.0\StrategyUml.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\StrategyUml\StrategyUml\obj\Debug\net8.0\StrategyUml.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\StrategyUml\StrategyUml\obj\Debug\net8.0\StrategyUml.AssemblyInfo.cs
+D:\Project\New folder (2)\StrategyUml\StrategyUml\obj\Debug\net8.0\StrategyUml.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\StrategyUml\StrategyUml\obj\Debug\net8.0\StrategyUml.dll
+D:\Project\New folder (2)\StrategyUml\StrategyUml\obj\Debug\net8.0\refint\StrategyUml.dll
+D:\Project\New folder (2)\StrategyUml\StrategyUml\obj\Debug\net8.0\StrategyUml.pdb
+D:\Project\New folder (2)\StrategyUml\StrategyUml\obj\Debug\net8.0\StrategyUml.genruntimeconfig.cache
+D:\Project\New folder (2)\StrategyUml\StrategyUml\obj\Debug\net8.0\ref\StrategyUml.dll

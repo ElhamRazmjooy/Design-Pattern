@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\Composite\Composite\bin\Debug\net8.0\CompositeUml.exe
+D:\Project\New folder (2)\Composite\Composite\bin\Debug\net8.0\CompositeUml.deps.json
+D:\Project\New folder (2)\Composite\Composite\bin\Debug\net8.0\CompositeUml.runtimeconfig.json
+D:\Project\New folder (2)\Composite\Composite\bin\Debug\net8.0\CompositeUml.dll
+D:\Project\New folder (2)\Composite\Composite\bin\Debug\net8.0\CompositeUml.pdb
+D:\Project\New folder (2)\Composite\Composite\obj\Debug\net8.0\CompositeUml.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\Composite\Composite\obj\Debug\net8.0\CompositeUml.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\Composite\Composite\obj\Debug\net8.0\CompositeUml.AssemblyInfo.cs
+D:\Project\New folder (2)\Composite\Composite\obj\Debug\net8.0\CompositeUml.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\Composite\Composite\obj\Debug\net8.0\CompositeUml.dll
+D:\Project\New folder (2)\Composite\Composite\obj\Debug\net8.0\refint\CompositeUml.dll
+D:\Project\New folder (2)\Composite\Composite\obj\Debug\net8.0\CompositeUml.pdb
+D:\Project\New folder (2)\Composite\Composite\obj\Debug\net8.0\CompositeUml.genruntimeconfig.cache
+D:\Project\New folder (2)\Composite\Composite\obj\Debug\net8.0\ref\CompositeUml.dll

@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\New folder (2)\\Composite\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA02CB3-64F3-DD73-6B7C-E483BCCBC620}|Composite\\CompositeUml.csproj|d:\\project\\new folder (2)\\composite\\composite\\compositeclass\\component.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA02CB3-64F3-DD73-6B7C-E483BCCBC620}|Composite\\CompositeUml.csproj|solutionrelative:composite\\compositeclass\\component.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA02CB3-64F3-DD73-6B7C-E483BCCBC620}|Composite\\CompositeUml.csproj|d:\\project\\new folder (2)\\composite\\composite\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA02CB3-64F3-DD73-6B7C-E483BCCBC620}|Composite\\CompositeUml.csproj|solutionrelative:composite\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\Composite\\Composite\\Program.cs",
+              "RelativeDocumentMoniker": "Composite\\Program.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\Composite\\Composite\\Program.cs",
+              "RelativeToolTip": "Composite\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwBEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T11:15:05.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Component.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\Composite\\Composite\\CompositeClass\\Component.cs",
+              "RelativeDocumentMoniker": "Composite\\CompositeClass\\Component.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\Composite\\Composite\\CompositeClass\\Component.cs",
+              "RelativeToolTip": "Composite\\CompositeClass\\Component.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwCIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T11:02:43.056Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

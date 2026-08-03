@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\ObjectAdapter\ClassAdapter\bin\Debug\net8.0\ClassAdapter.exe
+D:\Project\New folder (2)\ObjectAdapter\ClassAdapter\bin\Debug\net8.0\ClassAdapter.deps.json
+D:\Project\New folder (2)\ObjectAdapter\ClassAdapter\bin\Debug\net8.0\ClassAdapter.runtimeconfig.json
+D:\Project\New folder (2)\ObjectAdapter\ClassAdapter\bin\Debug\net8.0\ClassAdapter.dll
+D:\Project\New folder (2)\ObjectAdapter\ClassAdapter\bin\Debug\net8.0\ClassAdapter.pdb
+D:\Project\New folder (2)\ObjectAdapter\ClassAdapter\obj\Debug\net8.0\ClassAdapter.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\ObjectAdapter\ClassAdapter\obj\Debug\net8.0\ClassAdapter.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\ObjectAdapter\ClassAdapter\obj\Debug\net8.0\ClassAdapter.AssemblyInfo.cs
+D:\Project\New folder (2)\ObjectAdapter\ClassAdapter\obj\Debug\net8.0\ClassAdapter.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\ObjectAdapter\ClassAdapter\obj\Debug\net8.0\ClassAdapter.dll
+D:\Project\New folder (2)\ObjectAdapter\ClassAdapter\obj\Debug\net8.0\refint\ClassAdapter.dll
+D:\Project\New folder (2)\ObjectAdapter\ClassAdapter\obj\Debug\net8.0\ClassAdapter.pdb
+D:\Project\New folder (2)\ObjectAdapter\ClassAdapter\obj\Debug\net8.0\ClassAdapter.genruntimeconfig.cache
+D:\Project\New folder (2)\ObjectAdapter\ClassAdapter\obj\Debug\net8.0\ref\ClassAdapter.dll

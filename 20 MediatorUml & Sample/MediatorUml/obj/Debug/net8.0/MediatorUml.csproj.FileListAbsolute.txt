@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\MediatorUml\MediatorUml\bin\Debug\net8.0\MediatorUml.exe
+D:\Project\New folder (2)\MediatorUml\MediatorUml\bin\Debug\net8.0\MediatorUml.deps.json
+D:\Project\New folder (2)\MediatorUml\MediatorUml\bin\Debug\net8.0\MediatorUml.runtimeconfig.json
+D:\Project\New folder (2)\MediatorUml\MediatorUml\bin\Debug\net8.0\MediatorUml.dll
+D:\Project\New folder (2)\MediatorUml\MediatorUml\bin\Debug\net8.0\MediatorUml.pdb
+D:\Project\New folder (2)\MediatorUml\MediatorUml\obj\Debug\net8.0\MediatorUml.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\MediatorUml\MediatorUml\obj\Debug\net8.0\MediatorUml.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\MediatorUml\MediatorUml\obj\Debug\net8.0\MediatorUml.AssemblyInfo.cs
+D:\Project\New folder (2)\MediatorUml\MediatorUml\obj\Debug\net8.0\MediatorUml.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\MediatorUml\MediatorUml\obj\Debug\net8.0\MediatorUml.dll
+D:\Project\New folder (2)\MediatorUml\MediatorUml\obj\Debug\net8.0\refint\MediatorUml.dll
+D:\Project\New folder (2)\MediatorUml\MediatorUml\obj\Debug\net8.0\MediatorUml.pdb
+D:\Project\New folder (2)\MediatorUml\MediatorUml\obj\Debug\net8.0\MediatorUml.genruntimeconfig.cache
+D:\Project\New folder (2)\MediatorUml\MediatorUml\obj\Debug\net8.0\ref\MediatorUml.dll

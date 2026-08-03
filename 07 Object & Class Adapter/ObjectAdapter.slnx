@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ClassAdapter/ClassAdapter.csproj" />
+  <Project Path="ObjectAdapter/ObjectAdapter.csproj" />
+</Solution>

@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\FlyweightUml\FlyweightUml\bin\Debug\net8.0\FlyweightUml.exe
+D:\Project\New folder (2)\FlyweightUml\FlyweightUml\bin\Debug\net8.0\FlyweightUml.deps.json
+D:\Project\New folder (2)\FlyweightUml\FlyweightUml\bin\Debug\net8.0\FlyweightUml.runtimeconfig.json
+D:\Project\New folder (2)\FlyweightUml\FlyweightUml\bin\Debug\net8.0\FlyweightUml.dll
+D:\Project\New folder (2)\FlyweightUml\FlyweightUml\bin\Debug\net8.0\FlyweightUml.pdb
+D:\Project\New folder (2)\FlyweightUml\FlyweightUml\obj\Debug\net8.0\FlyweightUml.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\FlyweightUml\FlyweightUml\obj\Debug\net8.0\FlyweightUml.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\FlyweightUml\FlyweightUml\obj\Debug\net8.0\FlyweightUml.AssemblyInfo.cs
+D:\Project\New folder (2)\FlyweightUml\FlyweightUml\obj\Debug\net8.0\FlyweightUml.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\FlyweightUml\FlyweightUml\obj\Debug\net8.0\FlyweightUml.dll
+D:\Project\New folder (2)\FlyweightUml\FlyweightUml\obj\Debug\net8.0\refint\FlyweightUml.dll
+D:\Project\New folder (2)\FlyweightUml\FlyweightUml\obj\Debug\net8.0\FlyweightUml.pdb
+D:\Project\New folder (2)\FlyweightUml\FlyweightUml\obj\Debug\net8.0\FlyweightUml.genruntimeconfig.cache
+D:\Project\New folder (2)\FlyweightUml\FlyweightUml\obj\Debug\net8.0\ref\FlyweightUml.dll

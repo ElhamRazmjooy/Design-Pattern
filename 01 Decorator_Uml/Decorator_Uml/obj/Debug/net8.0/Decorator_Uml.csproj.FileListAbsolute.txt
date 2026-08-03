@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\Decorator_Uml\Decorator_Uml\bin\Debug\net8.0\Decorator_Uml.exe
+D:\Project\New folder (2)\Decorator_Uml\Decorator_Uml\bin\Debug\net8.0\Decorator_Uml.deps.json
+D:\Project\New folder (2)\Decorator_Uml\Decorator_Uml\bin\Debug\net8.0\Decorator_Uml.runtimeconfig.json
+D:\Project\New folder (2)\Decorator_Uml\Decorator_Uml\bin\Debug\net8.0\Decorator_Uml.dll
+D:\Project\New folder (2)\Decorator_Uml\Decorator_Uml\bin\Debug\net8.0\Decorator_Uml.pdb
+D:\Project\New folder (2)\Decorator_Uml\Decorator_Uml\obj\Debug\net8.0\Decorator_Uml.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\Decorator_Uml\Decorator_Uml\obj\Debug\net8.0\Decorator_Uml.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\Decorator_Uml\Decorator_Uml\obj\Debug\net8.0\Decorator_Uml.AssemblyInfo.cs
+D:\Project\New folder (2)\Decorator_Uml\Decorator_Uml\obj\Debug\net8.0\Decorator_Uml.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\Decorator_Uml\Decorator_Uml\obj\Debug\net8.0\Decorator_Uml.dll
+D:\Project\New folder (2)\Decorator_Uml\Decorator_Uml\obj\Debug\net8.0\refint\Decorator_Uml.dll
+D:\Project\New folder (2)\Decorator_Uml\Decorator_Uml\obj\Debug\net8.0\Decorator_Uml.pdb
+D:\Project\New folder (2)\Decorator_Uml\Decorator_Uml\obj\Debug\net8.0\Decorator_Uml.genruntimeconfig.cache
+D:\Project\New folder (2)\Decorator_Uml\Decorator_Uml\obj\Debug\net8.0\ref\Decorator_Uml.dll

@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\CommandUml\CommandUml\bin\Debug\net8.0\CommandUml.exe
+D:\Project\New folder (2)\CommandUml\CommandUml\bin\Debug\net8.0\CommandUml.deps.json
+D:\Project\New folder (2)\CommandUml\CommandUml\bin\Debug\net8.0\CommandUml.runtimeconfig.json
+D:\Project\New folder (2)\CommandUml\CommandUml\bin\Debug\net8.0\CommandUml.dll
+D:\Project\New folder (2)\CommandUml\CommandUml\bin\Debug\net8.0\CommandUml.pdb
+D:\Project\New folder (2)\CommandUml\CommandUml\obj\Debug\net8.0\CommandUml.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\CommandUml\CommandUml\obj\Debug\net8.0\CommandUml.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\CommandUml\CommandUml\obj\Debug\net8.0\CommandUml.AssemblyInfo.cs
+D:\Project\New folder (2)\CommandUml\CommandUml\obj\Debug\net8.0\CommandUml.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\CommandUml\CommandUml\obj\Debug\net8.0\CommandUml.dll
+D:\Project\New folder (2)\CommandUml\CommandUml\obj\Debug\net8.0\refint\CommandUml.dll
+D:\Project\New folder (2)\CommandUml\CommandUml\obj\Debug\net8.0\CommandUml.pdb
+D:\Project\New folder (2)\CommandUml\CommandUml\obj\Debug\net8.0\CommandUml.genruntimeconfig.cache
+D:\Project\New folder (2)\CommandUml\CommandUml\obj\Debug\net8.0\ref\CommandUml.dll

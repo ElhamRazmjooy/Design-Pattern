@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\NotificationSample\NotificationSample\bin\Debug\net8.0\NotificationSample.exe
+D:\Project\New folder (2)\NotificationSample\NotificationSample\bin\Debug\net8.0\NotificationSample.deps.json
+D:\Project\New folder (2)\NotificationSample\NotificationSample\bin\Debug\net8.0\NotificationSample.runtimeconfig.json
+D:\Project\New folder (2)\NotificationSample\NotificationSample\bin\Debug\net8.0\NotificationSample.dll
+D:\Project\New folder (2)\NotificationSample\NotificationSample\bin\Debug\net8.0\NotificationSample.pdb
+D:\Project\New folder (2)\NotificationSample\NotificationSample\obj\Debug\net8.0\NotificationSample.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\NotificationSample\NotificationSample\obj\Debug\net8.0\NotificationSample.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\NotificationSample\NotificationSample\obj\Debug\net8.0\NotificationSample.AssemblyInfo.cs
+D:\Project\New folder (2)\NotificationSample\NotificationSample\obj\Debug\net8.0\NotificationSample.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\NotificationSample\NotificationSample\obj\Debug\net8.0\NotificationSample.dll
+D:\Project\New folder (2)\NotificationSample\NotificationSample\obj\Debug\net8.0\refint\NotificationSample.dll
+D:\Project\New folder (2)\NotificationSample\NotificationSample\obj\Debug\net8.0\NotificationSample.pdb
+D:\Project\New folder (2)\NotificationSample\NotificationSample\obj\Debug\net8.0\NotificationSample.genruntimeconfig.cache
+D:\Project\New folder (2)\NotificationSample\NotificationSample\obj\Debug\net8.0\ref\NotificationSample.dll

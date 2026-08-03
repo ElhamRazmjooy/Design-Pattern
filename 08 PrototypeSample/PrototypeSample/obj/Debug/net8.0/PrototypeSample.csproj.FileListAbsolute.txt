@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\PrototypeSample\PrototypeSample\bin\Debug\net8.0\PrototypeSample.exe
+D:\Project\New folder (2)\PrototypeSample\PrototypeSample\bin\Debug\net8.0\PrototypeSample.deps.json
+D:\Project\New folder (2)\PrototypeSample\PrototypeSample\bin\Debug\net8.0\PrototypeSample.runtimeconfig.json
+D:\Project\New folder (2)\PrototypeSample\PrototypeSample\bin\Debug\net8.0\PrototypeSample.dll
+D:\Project\New folder (2)\PrototypeSample\PrototypeSample\bin\Debug\net8.0\PrototypeSample.pdb
+D:\Project\New folder (2)\PrototypeSample\PrototypeSample\obj\Debug\net8.0\PrototypeSample.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\PrototypeSample\PrototypeSample\obj\Debug\net8.0\PrototypeSample.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\PrototypeSample\PrototypeSample\obj\Debug\net8.0\PrototypeSample.AssemblyInfo.cs
+D:\Project\New folder (2)\PrototypeSample\PrototypeSample\obj\Debug\net8.0\PrototypeSample.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\PrototypeSample\PrototypeSample\obj\Debug\net8.0\PrototypeSample.dll
+D:\Project\New folder (2)\PrototypeSample\PrototypeSample\obj\Debug\net8.0\refint\PrototypeSample.dll
+D:\Project\New folder (2)\PrototypeSample\PrototypeSample\obj\Debug\net8.0\PrototypeSample.pdb
+D:\Project\New folder (2)\PrototypeSample\PrototypeSample\obj\Debug\net8.0\PrototypeSample.genruntimeconfig.cache
+D:\Project\New folder (2)\PrototypeSample\PrototypeSample\obj\Debug\net8.0\ref\PrototypeSample.dll

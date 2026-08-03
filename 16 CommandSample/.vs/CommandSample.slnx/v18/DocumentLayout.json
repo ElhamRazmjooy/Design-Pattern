@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\git\\Design Pattern\\16 CommandSample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{91354BE8-59AC-FE14-B6ED-C889FE20A056}|CommandSample\\CommandSample.csproj|d:\\git\\design pattern\\16 commandsample\\commandsample\\commands\\concreteaddtexttolabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91354BE8-59AC-FE14-B6ED-C889FE20A056}|CommandSample\\CommandSample.csproj|solutionrelative:commandsample\\commands\\concreteaddtexttolabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91354BE8-59AC-FE14-B6ED-C889FE20A056}|CommandSample\\CommandSample.csproj|d:\\git\\design pattern\\16 commandsample\\commandsample\\commands\\invokeredittext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91354BE8-59AC-FE14-B6ED-C889FE20A056}|CommandSample\\CommandSample.csproj|solutionrelative:commandsample\\commands\\invokeredittext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91354BE8-59AC-FE14-B6ED-C889FE20A056}|CommandSample\\CommandSample.csproj|d:\\git\\design pattern\\16 commandsample\\commandsample\\commands\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91354BE8-59AC-FE14-B6ED-C889FE20A056}|CommandSample\\CommandSample.csproj|solutionrelative:commandsample\\commands\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConcreteAddTextToLabel.cs",
+              "DocumentMoniker": "D:\\git\\Design Pattern\\16 CommandSample\\CommandSample\\Commands\\ConcreteAddTextToLabel.cs",
+              "RelativeDocumentMoniker": "CommandSample\\Commands\\ConcreteAddTextToLabel.cs",
+              "ToolTip": "D:\\git\\Design Pattern\\16 CommandSample\\CommandSample\\Commands\\ConcreteAddTextToLabel.cs",
+              "RelativeToolTip": "CommandSample\\Commands\\ConcreteAddTextToLabel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T02:08:03.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InvokerEditText.cs",
+              "DocumentMoniker": "D:\\git\\Design Pattern\\16 CommandSample\\CommandSample\\Commands\\InvokerEditText.cs",
+              "RelativeDocumentMoniker": "CommandSample\\Commands\\InvokerEditText.cs",
+              "ToolTip": "D:\\git\\Design Pattern\\16 CommandSample\\CommandSample\\Commands\\InvokerEditText.cs",
+              "RelativeToolTip": "CommandSample\\Commands\\InvokerEditText.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T02:08:02.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Command.cs",
+              "DocumentMoniker": "D:\\git\\Design Pattern\\16 CommandSample\\CommandSample\\Commands\\Command.cs",
+              "RelativeDocumentMoniker": "CommandSample\\Commands\\Command.cs",
+              "ToolTip": "D:\\git\\Design Pattern\\16 CommandSample\\CommandSample\\Commands\\Command.cs",
+              "RelativeToolTip": "CommandSample\\Commands\\Command.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T02:07:59.688Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

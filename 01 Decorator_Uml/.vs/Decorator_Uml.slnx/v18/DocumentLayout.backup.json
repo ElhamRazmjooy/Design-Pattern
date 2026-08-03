@@ -1,0 +1,111 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\New folder (2)\\Decorator_Uml\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A6B7611C-D400-4347-9CDD-01D155DA4F3E}|WebClientDecorator\\WebClientDecorator.csproj|d:\\project\\new folder (2)\\decorator_uml\\webclientdecorator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6B7611C-D400-4347-9CDD-01D155DA4F3E}|WebClientDecorator\\WebClientDecorator.csproj|solutionrelative:webclientdecorator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D39CC46C-AD24-284F-94DF-A188EC2CC61A}|Decorator_Uml\\Decorator_Uml.csproj|d:\\project\\new folder (2)\\decorator_uml\\decorator_uml\\uml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D39CC46C-AD24-284F-94DF-A188EC2CC61A}|Decorator_Uml\\Decorator_Uml.csproj|solutionrelative:decorator_uml\\uml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D39CC46C-AD24-284F-94DF-A188EC2CC61A}|Decorator_Uml\\Decorator_Uml.csproj|d:\\project\\new folder (2)\\decorator_uml\\decorator_uml\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D39CC46C-AD24-284F-94DF-A188EC2CC61A}|Decorator_Uml\\Decorator_Uml.csproj|solutionrelative:decorator_uml\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D39CC46C-AD24-284F-94DF-A188EC2CC61A}|Decorator_Uml\\Decorator_Uml.csproj|d:\\project\\new folder (2)\\decorator_uml\\decorator_uml\\decorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D39CC46C-AD24-284F-94DF-A188EC2CC61A}|Decorator_Uml\\Decorator_Uml.csproj|solutionrelative:decorator_uml\\decorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D39CC46C-AD24-284F-94DF-A188EC2CC61A}|Decorator_Uml\\Decorator_Uml.csproj|d:\\project\\new folder (2)\\decorator_uml\\decorator_uml\\sendemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D39CC46C-AD24-284F-94DF-A188EC2CC61A}|Decorator_Uml\\Decorator_Uml.csproj|solutionrelative:decorator_uml\\sendemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\Decorator_Uml\\WebClientDecorator\\Program.cs",
+              "RelativeDocumentMoniker": "WebClientDecorator\\Program.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\Decorator_Uml\\WebClientDecorator\\Program.cs",
+              "RelativeToolTip": "WebClientDecorator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T00:18:54.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\Decorator_Uml\\Decorator_Uml\\Program.cs",
+              "RelativeDocumentMoniker": "Decorator_Uml\\Program.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\Decorator_Uml\\Decorator_Uml\\Program.cs",
+              "RelativeToolTip": "Decorator_Uml\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-04T21:48:28.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Uml.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\Decorator_Uml\\Decorator_Uml\\Uml.cs",
+              "RelativeDocumentMoniker": "Decorator_Uml\\Uml.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\Decorator_Uml\\Decorator_Uml\\Uml.cs",
+              "RelativeToolTip": "Decorator_Uml\\Uml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-04T21:18:28.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SendEmail.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\Decorator_Uml\\Decorator_Uml\\SendEmail.cs",
+              "RelativeDocumentMoniker": "Decorator_Uml\\SendEmail.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\Decorator_Uml\\Decorator_Uml\\SendEmail.cs",
+              "RelativeToolTip": "Decorator_Uml\\SendEmail.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-04T21:12:50.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Decorator.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\Decorator_Uml\\Decorator_Uml\\Decorator.cs",
+              "RelativeDocumentMoniker": "Decorator_Uml\\Decorator.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\Decorator_Uml\\Decorator_Uml\\Decorator.cs",
+              "RelativeToolTip": "Decorator_Uml\\Decorator.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-04T21:12:48.211Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

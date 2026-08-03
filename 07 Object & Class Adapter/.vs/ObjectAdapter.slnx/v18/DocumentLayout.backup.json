@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\New folder (2)\\ObjectAdapter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{86F0FA54-C268-20C3-21AC-78480630D326}|ObjectAdapter\\ObjectAdapter.csproj|d:\\project\\new folder (2)\\objectadapter\\objectadapter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86F0FA54-C268-20C3-21AC-78480630D326}|ObjectAdapter\\ObjectAdapter.csproj|solutionrelative:objectadapter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE0A7EC2-FACB-4DBD-6189-17EEF2678743}|ClassAdapter\\ClassAdapter.csproj|d:\\project\\new folder (2)\\objectadapter\\classadapter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE0A7EC2-FACB-4DBD-6189-17EEF2678743}|ClassAdapter\\ClassAdapter.csproj|solutionrelative:classadapter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\ObjectAdapter\\ObjectAdapter\\Program.cs",
+              "RelativeDocumentMoniker": "ObjectAdapter\\Program.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\ObjectAdapter\\ObjectAdapter\\Program.cs",
+              "RelativeToolTip": "ObjectAdapter\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T11:16:29.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\ObjectAdapter\\ClassAdapter\\Program.cs",
+              "RelativeDocumentMoniker": "ClassAdapter\\Program.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\ObjectAdapter\\ClassAdapter\\Program.cs",
+              "RelativeToolTip": "ClassAdapter\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T11:15:48.429Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

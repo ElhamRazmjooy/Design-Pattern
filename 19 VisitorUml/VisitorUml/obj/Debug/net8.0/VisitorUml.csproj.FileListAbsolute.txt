@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\VisitorUml\VisitorUml\bin\Debug\net8.0\VisitorUml.exe
+D:\Project\New folder (2)\VisitorUml\VisitorUml\bin\Debug\net8.0\VisitorUml.deps.json
+D:\Project\New folder (2)\VisitorUml\VisitorUml\bin\Debug\net8.0\VisitorUml.runtimeconfig.json
+D:\Project\New folder (2)\VisitorUml\VisitorUml\bin\Debug\net8.0\VisitorUml.dll
+D:\Project\New folder (2)\VisitorUml\VisitorUml\bin\Debug\net8.0\VisitorUml.pdb
+D:\Project\New folder (2)\VisitorUml\VisitorUml\obj\Debug\net8.0\VisitorUml.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\VisitorUml\VisitorUml\obj\Debug\net8.0\VisitorUml.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\VisitorUml\VisitorUml\obj\Debug\net8.0\VisitorUml.AssemblyInfo.cs
+D:\Project\New folder (2)\VisitorUml\VisitorUml\obj\Debug\net8.0\VisitorUml.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\VisitorUml\VisitorUml\obj\Debug\net8.0\VisitorUml.dll
+D:\Project\New folder (2)\VisitorUml\VisitorUml\obj\Debug\net8.0\refint\VisitorUml.dll
+D:\Project\New folder (2)\VisitorUml\VisitorUml\obj\Debug\net8.0\VisitorUml.pdb
+D:\Project\New folder (2)\VisitorUml\VisitorUml\obj\Debug\net8.0\VisitorUml.genruntimeconfig.cache
+D:\Project\New folder (2)\VisitorUml\VisitorUml\obj\Debug\net8.0\ref\VisitorUml.dll

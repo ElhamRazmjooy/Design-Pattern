@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\New folder (2)\\PrototypeSample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{01268C88-C3A8-B93E-214E-2673A6CBDDC7}|PrototypeSample\\PrototypeSample.csproj|d:\\project\\new folder (2)\\prototypesample\\prototypesample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01268C88-C3A8-B93E-214E-2673A6CBDDC7}|PrototypeSample\\PrototypeSample.csproj|solutionrelative:prototypesample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01268C88-C3A8-B93E-214E-2673A6CBDDC7}|PrototypeSample\\PrototypeSample.csproj|d:\\project\\new folder (2)\\prototypesample\\prototypesample\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01268C88-C3A8-B93E-214E-2673A6CBDDC7}|PrototypeSample\\PrototypeSample.csproj|solutionrelative:prototypesample\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Address.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\PrototypeSample\\PrototypeSample\\Address.cs",
+              "RelativeDocumentMoniker": "PrototypeSample\\Address.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\PrototypeSample\\PrototypeSample\\Address.cs",
+              "RelativeToolTip": "PrototypeSample\\Address.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA1wBkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T19:23:02.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\PrototypeSample\\PrototypeSample\\Program.cs",
+              "RelativeDocumentMoniker": "PrototypeSample\\Program.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\PrototypeSample\\PrototypeSample\\Program.cs",
+              "RelativeToolTip": "PrototypeSample\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T19:22:29.146Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

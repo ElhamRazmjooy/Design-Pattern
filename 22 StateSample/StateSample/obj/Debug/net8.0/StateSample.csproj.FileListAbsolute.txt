@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\StateSample\StateSample\bin\Debug\net8.0\StateSample.exe
+D:\Project\New folder (2)\StateSample\StateSample\bin\Debug\net8.0\StateSample.deps.json
+D:\Project\New folder (2)\StateSample\StateSample\bin\Debug\net8.0\StateSample.runtimeconfig.json
+D:\Project\New folder (2)\StateSample\StateSample\bin\Debug\net8.0\StateSample.dll
+D:\Project\New folder (2)\StateSample\StateSample\bin\Debug\net8.0\StateSample.pdb
+D:\Project\New folder (2)\StateSample\StateSample\obj\Debug\net8.0\StateSample.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\StateSample\StateSample\obj\Debug\net8.0\StateSample.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\StateSample\StateSample\obj\Debug\net8.0\StateSample.AssemblyInfo.cs
+D:\Project\New folder (2)\StateSample\StateSample\obj\Debug\net8.0\StateSample.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\StateSample\StateSample\obj\Debug\net8.0\StateSample.dll
+D:\Project\New folder (2)\StateSample\StateSample\obj\Debug\net8.0\refint\StateSample.dll
+D:\Project\New folder (2)\StateSample\StateSample\obj\Debug\net8.0\StateSample.pdb
+D:\Project\New folder (2)\StateSample\StateSample\obj\Debug\net8.0\StateSample.genruntimeconfig.cache
+D:\Project\New folder (2)\StateSample\StateSample\obj\Debug\net8.0\ref\StateSample.dll

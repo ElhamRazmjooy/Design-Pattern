@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\FactoryMethodSample\FactoryMethodSample\bin\Debug\net8.0\FactoryMethodSample.exe
+D:\Project\New folder (2)\FactoryMethodSample\FactoryMethodSample\bin\Debug\net8.0\FactoryMethodSample.deps.json
+D:\Project\New folder (2)\FactoryMethodSample\FactoryMethodSample\bin\Debug\net8.0\FactoryMethodSample.runtimeconfig.json
+D:\Project\New folder (2)\FactoryMethodSample\FactoryMethodSample\bin\Debug\net8.0\FactoryMethodSample.dll
+D:\Project\New folder (2)\FactoryMethodSample\FactoryMethodSample\bin\Debug\net8.0\FactoryMethodSample.pdb
+D:\Project\New folder (2)\FactoryMethodSample\FactoryMethodSample\obj\Debug\net8.0\FactoryMethodSample.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\FactoryMethodSample\FactoryMethodSample\obj\Debug\net8.0\FactoryMethodSample.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\FactoryMethodSample\FactoryMethodSample\obj\Debug\net8.0\FactoryMethodSample.AssemblyInfo.cs
+D:\Project\New folder (2)\FactoryMethodSample\FactoryMethodSample\obj\Debug\net8.0\FactoryMethodSample.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\FactoryMethodSample\FactoryMethodSample\obj\Debug\net8.0\FactoryMethodSample.dll
+D:\Project\New folder (2)\FactoryMethodSample\FactoryMethodSample\obj\Debug\net8.0\refint\FactoryMethodSample.dll
+D:\Project\New folder (2)\FactoryMethodSample\FactoryMethodSample\obj\Debug\net8.0\FactoryMethodSample.pdb
+D:\Project\New folder (2)\FactoryMethodSample\FactoryMethodSample\obj\Debug\net8.0\FactoryMethodSample.genruntimeconfig.cache
+D:\Project\New folder (2)\FactoryMethodSample\FactoryMethodSample\obj\Debug\net8.0\ref\FactoryMethodSample.dll

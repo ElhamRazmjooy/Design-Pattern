@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\DecoratorSample\DecoratorSample\bin\Debug\net8.0\DecoratorSample.exe
+D:\Project\New folder (2)\DecoratorSample\DecoratorSample\bin\Debug\net8.0\DecoratorSample.deps.json
+D:\Project\New folder (2)\DecoratorSample\DecoratorSample\bin\Debug\net8.0\DecoratorSample.runtimeconfig.json
+D:\Project\New folder (2)\DecoratorSample\DecoratorSample\bin\Debug\net8.0\DecoratorSample.dll
+D:\Project\New folder (2)\DecoratorSample\DecoratorSample\bin\Debug\net8.0\DecoratorSample.pdb
+D:\Project\New folder (2)\DecoratorSample\DecoratorSample\obj\Debug\net8.0\DecoratorSample.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\DecoratorSample\DecoratorSample\obj\Debug\net8.0\DecoratorSample.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\DecoratorSample\DecoratorSample\obj\Debug\net8.0\DecoratorSample.AssemblyInfo.cs
+D:\Project\New folder (2)\DecoratorSample\DecoratorSample\obj\Debug\net8.0\DecoratorSample.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\DecoratorSample\DecoratorSample\obj\Debug\net8.0\DecoratorSample.dll
+D:\Project\New folder (2)\DecoratorSample\DecoratorSample\obj\Debug\net8.0\refint\DecoratorSample.dll
+D:\Project\New folder (2)\DecoratorSample\DecoratorSample\obj\Debug\net8.0\DecoratorSample.pdb
+D:\Project\New folder (2)\DecoratorSample\DecoratorSample\obj\Debug\net8.0\DecoratorSample.genruntimeconfig.cache
+D:\Project\New folder (2)\DecoratorSample\DecoratorSample\obj\Debug\net8.0\ref\DecoratorSample.dll

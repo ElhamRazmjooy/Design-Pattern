@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\New folder (2)\\BuilderUml\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{859EFED1-C810-5E04-B3A6-F0DD18D57249}|BuilderUml\\BuilderUml.csproj|d:\\project\\new folder (2)\\builderuml\\builderuml\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{859EFED1-C810-5E04-B3A6-F0DD18D57249}|BuilderUml\\BuilderUml.csproj|solutionrelative:builderuml\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{859EFED1-C810-5E04-B3A6-F0DD18D57249}|BuilderUml\\BuilderUml.csproj|d:\\project\\new folder (2)\\builderuml\\builderuml\\classes\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{859EFED1-C810-5E04-B3A6-F0DD18D57249}|BuilderUml\\BuilderUml.csproj|solutionrelative:builderuml\\classes\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{859EFED1-C810-5E04-B3A6-F0DD18D57249}|BuilderUml\\BuilderUml.csproj|d:\\project\\new folder (2)\\builderuml\\builderuml\\builder\\director.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{859EFED1-C810-5E04-B3A6-F0DD18D57249}|BuilderUml\\BuilderUml.csproj|solutionrelative:builderuml\\builder\\director.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{859EFED1-C810-5E04-B3A6-F0DD18D57249}|BuilderUml\\BuilderUml.csproj|d:\\project\\new folder (2)\\builderuml\\builderuml\\builder\\builder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{859EFED1-C810-5E04-B3A6-F0DD18D57249}|BuilderUml\\BuilderUml.csproj|solutionrelative:builderuml\\builder\\builder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{859EFED1-C810-5E04-B3A6-F0DD18D57249}|BuilderUml\\BuilderUml.csproj|d:\\project\\new folder (2)\\builderuml\\builderuml\\builder\\concretebuilder1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{859EFED1-C810-5E04-B3A6-F0DD18D57249}|BuilderUml\\BuilderUml.csproj|solutionrelative:builderuml\\builder\\concretebuilder1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{859EFED1-C810-5E04-B3A6-F0DD18D57249}|BuilderUml\\BuilderUml.csproj|d:\\project\\new folder (2)\\builderuml\\builderuml\\builder\\concretebuilder2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{859EFED1-C810-5E04-B3A6-F0DD18D57249}|BuilderUml\\BuilderUml.csproj|solutionrelative:builderuml\\builder\\concretebuilder2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\BuilderUml\\BuilderUml\\Program.cs",
+              "RelativeDocumentMoniker": "BuilderUml\\Program.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\BuilderUml\\BuilderUml\\Program.cs",
+              "RelativeToolTip": "BuilderUml\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T01:23:36.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\BuilderUml\\BuilderUml\\Classes\\Product.cs",
+              "RelativeDocumentMoniker": "BuilderUml\\Classes\\Product.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\BuilderUml\\BuilderUml\\Classes\\Product.cs",
+              "RelativeToolTip": "BuilderUml\\Classes\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T01:23:31.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Director.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\BuilderUml\\BuilderUml\\Builder\\Director.cs",
+              "RelativeDocumentMoniker": "BuilderUml\\Builder\\Director.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\BuilderUml\\BuilderUml\\Builder\\Director.cs*",
+              "RelativeToolTip": "BuilderUml\\Builder\\Director.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T01:23:07.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConcreteBuilder2.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\BuilderUml\\BuilderUml\\Builder\\ConcreteBuilder2.cs",
+              "RelativeDocumentMoniker": "BuilderUml\\Builder\\ConcreteBuilder2.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\BuilderUml\\BuilderUml\\Builder\\ConcreteBuilder2.cs*",
+              "RelativeToolTip": "BuilderUml\\Builder\\ConcreteBuilder2.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T01:22:31.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ConcreteBuilder1.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\BuilderUml\\BuilderUml\\Builder\\ConcreteBuilder1.cs",
+              "RelativeDocumentMoniker": "BuilderUml\\Builder\\ConcreteBuilder1.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\BuilderUml\\BuilderUml\\Builder\\ConcreteBuilder1.cs*",
+              "RelativeToolTip": "BuilderUml\\Builder\\ConcreteBuilder1.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T01:21:31.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Builder.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\BuilderUml\\BuilderUml\\Builder\\Builder.cs",
+              "RelativeDocumentMoniker": "BuilderUml\\Builder\\Builder.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\BuilderUml\\BuilderUml\\Builder\\Builder.cs*",
+              "RelativeToolTip": "BuilderUml\\Builder\\Builder.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T01:20:50.158Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

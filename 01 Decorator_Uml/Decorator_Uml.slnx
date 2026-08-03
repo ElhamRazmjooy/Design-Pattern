@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Decorator_Uml/Decorator_Uml.csproj" />
+  <Project Path="WebClientDecorator/WebClientDecorator.csproj" Id="a6b7611c-d400-4347-9cdd-01d155da4f3e" />
+</Solution>

@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\New folder (2)\\FacadeUml\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DD6851-82CA-32DD-4F67-90CD3774567C}|FacadeUml\\FacadeUml.csproj|d:\\project\\new folder (2)\\facadeuml\\facadeuml\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DD6851-82CA-32DD-4F67-90CD3774567C}|FacadeUml\\FacadeUml.csproj|solutionrelative:facadeuml\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DD6851-82CA-32DD-4F67-90CD3774567C}|FacadeUml\\FacadeUml.csproj|d:\\project\\new folder (2)\\facadeuml\\facadeuml\\subsys3\\class3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DD6851-82CA-32DD-4F67-90CD3774567C}|FacadeUml\\FacadeUml.csproj|solutionrelative:facadeuml\\subsys3\\class3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DD6851-82CA-32DD-4F67-90CD3774567C}|FacadeUml\\FacadeUml.csproj|d:\\project\\new folder (2)\\facadeuml\\facadeuml\\subsys2\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DD6851-82CA-32DD-4F67-90CD3774567C}|FacadeUml\\FacadeUml.csproj|solutionrelative:facadeuml\\subsys2\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DD6851-82CA-32DD-4F67-90CD3774567C}|FacadeUml\\FacadeUml.csproj|d:\\project\\new folder (2)\\facadeuml\\facadeuml\\subsys1\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DD6851-82CA-32DD-4F67-90CD3774567C}|FacadeUml\\FacadeUml.csproj|solutionrelative:facadeuml\\subsys1\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\FacadeUml\\FacadeUml\\Program.cs",
+              "RelativeDocumentMoniker": "FacadeUml\\Program.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\FacadeUml\\FacadeUml\\Program.cs",
+              "RelativeToolTip": "FacadeUml\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T00:20:50.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class3.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\FacadeUml\\FacadeUml\\SubSys3\\Class3.cs",
+              "RelativeDocumentMoniker": "FacadeUml\\SubSys3\\Class3.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\FacadeUml\\FacadeUml\\SubSys3\\Class3.cs",
+              "RelativeToolTip": "FacadeUml\\SubSys3\\Class3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T00:20:41.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class2.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\FacadeUml\\FacadeUml\\SubSys2\\Class2.cs",
+              "RelativeDocumentMoniker": "FacadeUml\\SubSys2\\Class2.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\FacadeUml\\FacadeUml\\SubSys2\\Class2.cs",
+              "RelativeToolTip": "FacadeUml\\SubSys2\\Class2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T00:20:38.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\FacadeUml\\FacadeUml\\SubSys1\\Class1.cs",
+              "RelativeDocumentMoniker": "FacadeUml\\SubSys1\\Class1.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\FacadeUml\\FacadeUml\\SubSys1\\Class1.cs",
+              "RelativeToolTip": "FacadeUml\\SubSys1\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T00:20:33.742Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

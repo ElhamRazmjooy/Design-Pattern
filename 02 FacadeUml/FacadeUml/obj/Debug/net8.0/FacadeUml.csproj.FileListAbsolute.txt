@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\FacadeUml\FacadeUml\bin\Debug\net8.0\FacadeUml.exe
+D:\Project\New folder (2)\FacadeUml\FacadeUml\bin\Debug\net8.0\FacadeUml.deps.json
+D:\Project\New folder (2)\FacadeUml\FacadeUml\bin\Debug\net8.0\FacadeUml.runtimeconfig.json
+D:\Project\New folder (2)\FacadeUml\FacadeUml\bin\Debug\net8.0\FacadeUml.dll
+D:\Project\New folder (2)\FacadeUml\FacadeUml\bin\Debug\net8.0\FacadeUml.pdb
+D:\Project\New folder (2)\FacadeUml\FacadeUml\obj\Debug\net8.0\FacadeUml.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\FacadeUml\FacadeUml\obj\Debug\net8.0\FacadeUml.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\FacadeUml\FacadeUml\obj\Debug\net8.0\FacadeUml.AssemblyInfo.cs
+D:\Project\New folder (2)\FacadeUml\FacadeUml\obj\Debug\net8.0\FacadeUml.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\FacadeUml\FacadeUml\obj\Debug\net8.0\FacadeUml.dll
+D:\Project\New folder (2)\FacadeUml\FacadeUml\obj\Debug\net8.0\refint\FacadeUml.dll
+D:\Project\New folder (2)\FacadeUml\FacadeUml\obj\Debug\net8.0\FacadeUml.pdb
+D:\Project\New folder (2)\FacadeUml\FacadeUml\obj\Debug\net8.0\FacadeUml.genruntimeconfig.cache
+D:\Project\New folder (2)\FacadeUml\FacadeUml\obj\Debug\net8.0\ref\FacadeUml.dll

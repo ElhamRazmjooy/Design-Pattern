@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\StateUml\StateUml\bin\Debug\net8.0\StateUml.exe
+D:\Project\New folder (2)\StateUml\StateUml\bin\Debug\net8.0\StateUml.deps.json
+D:\Project\New folder (2)\StateUml\StateUml\bin\Debug\net8.0\StateUml.runtimeconfig.json
+D:\Project\New folder (2)\StateUml\StateUml\bin\Debug\net8.0\StateUml.dll
+D:\Project\New folder (2)\StateUml\StateUml\bin\Debug\net8.0\StateUml.pdb
+D:\Project\New folder (2)\StateUml\StateUml\obj\Debug\net8.0\StateUml.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\StateUml\StateUml\obj\Debug\net8.0\StateUml.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\StateUml\StateUml\obj\Debug\net8.0\StateUml.AssemblyInfo.cs
+D:\Project\New folder (2)\StateUml\StateUml\obj\Debug\net8.0\StateUml.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\StateUml\StateUml\obj\Debug\net8.0\StateUml.dll
+D:\Project\New folder (2)\StateUml\StateUml\obj\Debug\net8.0\refint\StateUml.dll
+D:\Project\New folder (2)\StateUml\StateUml\obj\Debug\net8.0\StateUml.pdb
+D:\Project\New folder (2)\StateUml\StateUml\obj\Debug\net8.0\StateUml.genruntimeconfig.cache
+D:\Project\New folder (2)\StateUml\StateUml\obj\Debug\net8.0\ref\StateUml.dll

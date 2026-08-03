@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\New folder (2)\\StrategyUml\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F0FB07C9-D5CB-AA12-363A-B85B491DC2B9}|StrategyUml\\StrategyUml.csproj|d:\\project\\new folder (2)\\strategyuml\\strategyuml\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0FB07C9-D5CB-AA12-363A-B85B491DC2B9}|StrategyUml\\StrategyUml.csproj|solutionrelative:strategyuml\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\StrategyUml\\StrategyUml\\Program.cs",
+              "RelativeDocumentMoniker": "StrategyUml\\Program.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\StrategyUml\\StrategyUml\\Program.cs",
+              "RelativeToolTip": "StrategyUml\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T09:52:27.135Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

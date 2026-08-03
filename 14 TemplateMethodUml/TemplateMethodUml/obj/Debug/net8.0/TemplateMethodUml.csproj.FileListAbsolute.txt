@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\TemplateMethodUml\TemplateMethodUml\bin\Debug\net8.0\TemplateMethodUml.exe
+D:\Project\New folder (2)\TemplateMethodUml\TemplateMethodUml\bin\Debug\net8.0\TemplateMethodUml.deps.json
+D:\Project\New folder (2)\TemplateMethodUml\TemplateMethodUml\bin\Debug\net8.0\TemplateMethodUml.runtimeconfig.json
+D:\Project\New folder (2)\TemplateMethodUml\TemplateMethodUml\bin\Debug\net8.0\TemplateMethodUml.dll
+D:\Project\New folder (2)\TemplateMethodUml\TemplateMethodUml\bin\Debug\net8.0\TemplateMethodUml.pdb
+D:\Project\New folder (2)\TemplateMethodUml\TemplateMethodUml\obj\Debug\net8.0\TemplateMethodUml.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\TemplateMethodUml\TemplateMethodUml\obj\Debug\net8.0\TemplateMethodUml.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\TemplateMethodUml\TemplateMethodUml\obj\Debug\net8.0\TemplateMethodUml.AssemblyInfo.cs
+D:\Project\New folder (2)\TemplateMethodUml\TemplateMethodUml\obj\Debug\net8.0\TemplateMethodUml.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\TemplateMethodUml\TemplateMethodUml\obj\Debug\net8.0\TemplateMethodUml.dll
+D:\Project\New folder (2)\TemplateMethodUml\TemplateMethodUml\obj\Debug\net8.0\refint\TemplateMethodUml.dll
+D:\Project\New folder (2)\TemplateMethodUml\TemplateMethodUml\obj\Debug\net8.0\TemplateMethodUml.pdb
+D:\Project\New folder (2)\TemplateMethodUml\TemplateMethodUml\obj\Debug\net8.0\TemplateMethodUml.genruntimeconfig.cache
+D:\Project\New folder (2)\TemplateMethodUml\TemplateMethodUml\obj\Debug\net8.0\ref\TemplateMethodUml.dll

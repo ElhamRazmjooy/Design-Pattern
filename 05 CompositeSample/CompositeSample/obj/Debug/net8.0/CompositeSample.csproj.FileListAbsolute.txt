@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\CompositeSample\CompositeSample\bin\Debug\net8.0\CompositeSample.exe
+D:\Project\New folder (2)\CompositeSample\CompositeSample\bin\Debug\net8.0\CompositeSample.deps.json
+D:\Project\New folder (2)\CompositeSample\CompositeSample\bin\Debug\net8.0\CompositeSample.runtimeconfig.json
+D:\Project\New folder (2)\CompositeSample\CompositeSample\bin\Debug\net8.0\CompositeSample.dll
+D:\Project\New folder (2)\CompositeSample\CompositeSample\bin\Debug\net8.0\CompositeSample.pdb
+D:\Project\New folder (2)\CompositeSample\CompositeSample\obj\Debug\net8.0\CompositeSample.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\CompositeSample\CompositeSample\obj\Debug\net8.0\CompositeSample.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\CompositeSample\CompositeSample\obj\Debug\net8.0\CompositeSample.AssemblyInfo.cs
+D:\Project\New folder (2)\CompositeSample\CompositeSample\obj\Debug\net8.0\CompositeSample.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\CompositeSample\CompositeSample\obj\Debug\net8.0\CompositeSample.dll
+D:\Project\New folder (2)\CompositeSample\CompositeSample\obj\Debug\net8.0\refint\CompositeSample.dll
+D:\Project\New folder (2)\CompositeSample\CompositeSample\obj\Debug\net8.0\CompositeSample.pdb
+D:\Project\New folder (2)\CompositeSample\CompositeSample\obj\Debug\net8.0\CompositeSample.genruntimeconfig.cache
+D:\Project\New folder (2)\CompositeSample\CompositeSample\obj\Debug\net8.0\ref\CompositeSample.dll

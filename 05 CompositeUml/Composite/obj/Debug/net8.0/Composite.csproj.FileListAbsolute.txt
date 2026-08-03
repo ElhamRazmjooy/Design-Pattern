@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\Composite\Composite\obj\Debug\net8.0\Composite.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\Composite\Composite\obj\Debug\net8.0\Composite.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\Composite\Composite\obj\Debug\net8.0\Composite.AssemblyInfo.cs
+D:\Project\New folder (2)\Composite\Composite\obj\Debug\net8.0\Composite.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\Composite\Composite\bin\Debug\net8.0\Composite.exe
+D:\Project\New folder (2)\Composite\Composite\bin\Debug\net8.0\Composite.deps.json
+D:\Project\New folder (2)\Composite\Composite\bin\Debug\net8.0\Composite.runtimeconfig.json
+D:\Project\New folder (2)\Composite\Composite\bin\Debug\net8.0\Composite.dll
+D:\Project\New folder (2)\Composite\Composite\bin\Debug\net8.0\Composite.pdb
+D:\Project\New folder (2)\Composite\Composite\obj\Debug\net8.0\Composite.dll
+D:\Project\New folder (2)\Composite\Composite\obj\Debug\net8.0\refint\Composite.dll
+D:\Project\New folder (2)\Composite\Composite\obj\Debug\net8.0\Composite.pdb
+D:\Project\New folder (2)\Composite\Composite\obj\Debug\net8.0\Composite.genruntimeconfig.cache
+D:\Project\New folder (2)\Composite\Composite\obj\Debug\net8.0\ref\Composite.dll

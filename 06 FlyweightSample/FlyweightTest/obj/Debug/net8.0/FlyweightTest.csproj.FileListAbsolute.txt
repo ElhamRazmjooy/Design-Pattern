@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\FlyweightTest\FlyweightTest\bin\Debug\net8.0\FlyweightTest.exe
+D:\Project\New folder (2)\FlyweightTest\FlyweightTest\bin\Debug\net8.0\FlyweightTest.deps.json
+D:\Project\New folder (2)\FlyweightTest\FlyweightTest\bin\Debug\net8.0\FlyweightTest.runtimeconfig.json
+D:\Project\New folder (2)\FlyweightTest\FlyweightTest\bin\Debug\net8.0\FlyweightTest.dll
+D:\Project\New folder (2)\FlyweightTest\FlyweightTest\bin\Debug\net8.0\FlyweightTest.pdb
+D:\Project\New folder (2)\FlyweightTest\FlyweightTest\obj\Debug\net8.0\FlyweightTest.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\FlyweightTest\FlyweightTest\obj\Debug\net8.0\FlyweightTest.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\FlyweightTest\FlyweightTest\obj\Debug\net8.0\FlyweightTest.AssemblyInfo.cs
+D:\Project\New folder (2)\FlyweightTest\FlyweightTest\obj\Debug\net8.0\FlyweightTest.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\FlyweightTest\FlyweightTest\obj\Debug\net8.0\FlyweightTest.dll
+D:\Project\New folder (2)\FlyweightTest\FlyweightTest\obj\Debug\net8.0\refint\FlyweightTest.dll
+D:\Project\New folder (2)\FlyweightTest\FlyweightTest\obj\Debug\net8.0\FlyweightTest.pdb
+D:\Project\New folder (2)\FlyweightTest\FlyweightTest\obj\Debug\net8.0\FlyweightTest.genruntimeconfig.cache
+D:\Project\New folder (2)\FlyweightTest\FlyweightTest\obj\Debug\net8.0\ref\FlyweightTest.dll

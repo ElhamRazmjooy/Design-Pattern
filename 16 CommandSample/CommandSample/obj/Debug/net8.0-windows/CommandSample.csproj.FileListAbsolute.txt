@@ -1,0 +1,16 @@
+D:\Project\New folder (2)\CommandSample\CommandSample\bin\Debug\net8.0-windows\CommandSample.exe
+D:\Project\New folder (2)\CommandSample\CommandSample\bin\Debug\net8.0-windows\CommandSample.deps.json
+D:\Project\New folder (2)\CommandSample\CommandSample\bin\Debug\net8.0-windows\CommandSample.runtimeconfig.json
+D:\Project\New folder (2)\CommandSample\CommandSample\bin\Debug\net8.0-windows\CommandSample.dll
+D:\Project\New folder (2)\CommandSample\CommandSample\bin\Debug\net8.0-windows\CommandSample.pdb
+D:\Project\New folder (2)\CommandSample\CommandSample\obj\Debug\net8.0-windows\CommandSample.Form1.resources
+D:\Project\New folder (2)\CommandSample\CommandSample\obj\Debug\net8.0-windows\CommandSample.csproj.GenerateResource.cache
+D:\Project\New folder (2)\CommandSample\CommandSample\obj\Debug\net8.0-windows\CommandSample.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\CommandSample\CommandSample\obj\Debug\net8.0-windows\CommandSample.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\CommandSample\CommandSample\obj\Debug\net8.0-windows\CommandSample.AssemblyInfo.cs
+D:\Project\New folder (2)\CommandSample\CommandSample\obj\Debug\net8.0-windows\CommandSample.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\CommandSample\CommandSample\obj\Debug\net8.0-windows\CommandSample.dll
+D:\Project\New folder (2)\CommandSample\CommandSample\obj\Debug\net8.0-windows\refint\CommandSample.dll
+D:\Project\New folder (2)\CommandSample\CommandSample\obj\Debug\net8.0-windows\CommandSample.pdb
+D:\Project\New folder (2)\CommandSample\CommandSample\obj\Debug\net8.0-windows\CommandSample.genruntimeconfig.cache
+D:\Project\New folder (2)\CommandSample\CommandSample\obj\Debug\net8.0-windows\ref\CommandSample.dll

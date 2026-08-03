@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\git\\Design Pattern\\StateSample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9243D6F6-C18F-4810-68E8-43B5A07F9A26}|StateSample\\StateSample.csproj|d:\\git\\design pattern\\statesample\\statesample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9243D6F6-C18F-4810-68E8-43B5A07F9A26}|StateSample\\StateSample.csproj|solutionrelative:statesample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9243D6F6-C18F-4810-68E8-43B5A07F9A26}|StateSample\\StateSample.csproj|d:\\git\\design pattern\\statesample\\statesample\\orders\\canceledstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9243D6F6-C18F-4810-68E8-43B5A07F9A26}|StateSample\\StateSample.csproj|solutionrelative:statesample\\orders\\canceledstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\git\\Design Pattern\\StateSample\\StateSample\\Program.cs",
+              "RelativeDocumentMoniker": "StateSample\\Program.cs",
+              "ToolTip": "D:\\git\\Design Pattern\\StateSample\\StateSample\\Program.cs",
+              "RelativeToolTip": "StateSample\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T11:08:25.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CanceledState.cs",
+              "DocumentMoniker": "D:\\git\\Design Pattern\\StateSample\\StateSample\\Orders\\CanceledState.cs",
+              "RelativeDocumentMoniker": "StateSample\\Orders\\CanceledState.cs",
+              "ToolTip": "D:\\git\\Design Pattern\\StateSample\\StateSample\\Orders\\CanceledState.cs",
+              "RelativeToolTip": "StateSample\\Orders\\CanceledState.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T10:56:18.543Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

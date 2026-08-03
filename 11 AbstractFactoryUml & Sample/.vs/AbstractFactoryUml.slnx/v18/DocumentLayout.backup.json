@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\New folder (2)\\AbstractFactoryUml\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35681ACB-9D2C-A966-B90D-C9559AAFCB32}|AbstractFactoryUml\\AbstractFactoryUml.csproj|d:\\project\\new folder (2)\\abstractfactoryuml\\abstractfactoryuml\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35681ACB-9D2C-A966-B90D-C9559AAFCB32}|AbstractFactoryUml\\AbstractFactoryUml.csproj|solutionrelative:abstractfactoryuml\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35681ACB-9D2C-A966-B90D-C9559AAFCB32}|AbstractFactoryUml\\AbstractFactoryUml.csproj|d:\\project\\new folder (2)\\abstractfactoryuml\\abstractfactoryuml\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35681ACB-9D2C-A966-B90D-C9559AAFCB32}|AbstractFactoryUml\\AbstractFactoryUml.csproj|solutionrelative:abstractfactoryuml\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\AbstractFactoryUml\\AbstractFactoryUml\\Program.cs",
+              "RelativeDocumentMoniker": "AbstractFactoryUml\\Program.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\AbstractFactoryUml\\AbstractFactoryUml\\Program.cs",
+              "RelativeToolTip": "AbstractFactoryUml\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwBEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T02:34:50.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\AbstractFactoryUml\\AbstractFactoryUml\\Class1.cs",
+              "RelativeDocumentMoniker": "AbstractFactoryUml\\Class1.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\AbstractFactoryUml\\AbstractFactoryUml\\Class1.cs",
+              "RelativeToolTip": "AbstractFactoryUml\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T02:23:12.665Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

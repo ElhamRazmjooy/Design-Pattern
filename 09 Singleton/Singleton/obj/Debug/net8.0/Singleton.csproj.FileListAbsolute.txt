@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\Singleton\Singleton\bin\Debug\net8.0\Singleton.exe
+D:\Project\New folder (2)\Singleton\Singleton\bin\Debug\net8.0\Singleton.deps.json
+D:\Project\New folder (2)\Singleton\Singleton\bin\Debug\net8.0\Singleton.runtimeconfig.json
+D:\Project\New folder (2)\Singleton\Singleton\bin\Debug\net8.0\Singleton.dll
+D:\Project\New folder (2)\Singleton\Singleton\bin\Debug\net8.0\Singleton.pdb
+D:\Project\New folder (2)\Singleton\Singleton\obj\Debug\net8.0\Singleton.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\Singleton\Singleton\obj\Debug\net8.0\Singleton.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\Singleton\Singleton\obj\Debug\net8.0\Singleton.AssemblyInfo.cs
+D:\Project\New folder (2)\Singleton\Singleton\obj\Debug\net8.0\Singleton.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\Singleton\Singleton\obj\Debug\net8.0\Singleton.dll
+D:\Project\New folder (2)\Singleton\Singleton\obj\Debug\net8.0\refint\Singleton.dll
+D:\Project\New folder (2)\Singleton\Singleton\obj\Debug\net8.0\Singleton.pdb
+D:\Project\New folder (2)\Singleton\Singleton\obj\Debug\net8.0\Singleton.genruntimeconfig.cache
+D:\Project\New folder (2)\Singleton\Singleton\obj\Debug\net8.0\ref\Singleton.dll

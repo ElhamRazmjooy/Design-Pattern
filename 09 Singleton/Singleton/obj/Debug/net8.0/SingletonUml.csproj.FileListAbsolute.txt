@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\Singleton\Singleton\bin\Debug\net8.0\SingletonUml.exe
+D:\Project\New folder (2)\Singleton\Singleton\bin\Debug\net8.0\SingletonUml.deps.json
+D:\Project\New folder (2)\Singleton\Singleton\bin\Debug\net8.0\SingletonUml.runtimeconfig.json
+D:\Project\New folder (2)\Singleton\Singleton\bin\Debug\net8.0\SingletonUml.dll
+D:\Project\New folder (2)\Singleton\Singleton\bin\Debug\net8.0\SingletonUml.pdb
+D:\Project\New folder (2)\Singleton\Singleton\obj\Debug\net8.0\SingletonUml.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\Singleton\Singleton\obj\Debug\net8.0\SingletonUml.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\Singleton\Singleton\obj\Debug\net8.0\SingletonUml.AssemblyInfo.cs
+D:\Project\New folder (2)\Singleton\Singleton\obj\Debug\net8.0\SingletonUml.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\Singleton\Singleton\obj\Debug\net8.0\SingletonUml.dll
+D:\Project\New folder (2)\Singleton\Singleton\obj\Debug\net8.0\refint\SingletonUml.dll
+D:\Project\New folder (2)\Singleton\Singleton\obj\Debug\net8.0\SingletonUml.pdb
+D:\Project\New folder (2)\Singleton\Singleton\obj\Debug\net8.0\SingletonUml.genruntimeconfig.cache
+D:\Project\New folder (2)\Singleton\Singleton\obj\Debug\net8.0\ref\SingletonUml.dll

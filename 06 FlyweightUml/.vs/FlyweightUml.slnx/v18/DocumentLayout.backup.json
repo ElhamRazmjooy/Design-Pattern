@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\New folder (2)\\FlyweightUml\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B2802AD-1B76-D837-6E17-A4F78358708D}|FlyweightUml\\FlyweightUml.csproj|d:\\project\\new folder (2)\\flyweightuml\\flyweightuml\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B2802AD-1B76-D837-6E17-A4F78358708D}|FlyweightUml\\FlyweightUml.csproj|solutionrelative:flyweightuml\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\FlyweightUml\\FlyweightUml\\Program.cs",
+              "RelativeDocumentMoniker": "FlyweightUml\\Program.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\FlyweightUml\\FlyweightUml\\Program.cs*",
+              "RelativeToolTip": "FlyweightUml\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T13:42:49.213Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

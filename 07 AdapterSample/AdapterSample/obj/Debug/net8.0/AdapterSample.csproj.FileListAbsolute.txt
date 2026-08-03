@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\AdapterSample\AdapterSample\bin\Debug\net8.0\AdapterSample.exe
+D:\Project\New folder (2)\AdapterSample\AdapterSample\bin\Debug\net8.0\AdapterSample.deps.json
+D:\Project\New folder (2)\AdapterSample\AdapterSample\bin\Debug\net8.0\AdapterSample.runtimeconfig.json
+D:\Project\New folder (2)\AdapterSample\AdapterSample\bin\Debug\net8.0\AdapterSample.dll
+D:\Project\New folder (2)\AdapterSample\AdapterSample\bin\Debug\net8.0\AdapterSample.pdb
+D:\Project\New folder (2)\AdapterSample\AdapterSample\obj\Debug\net8.0\AdapterSample.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\AdapterSample\AdapterSample\obj\Debug\net8.0\AdapterSample.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\AdapterSample\AdapterSample\obj\Debug\net8.0\AdapterSample.AssemblyInfo.cs
+D:\Project\New folder (2)\AdapterSample\AdapterSample\obj\Debug\net8.0\AdapterSample.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\AdapterSample\AdapterSample\obj\Debug\net8.0\AdapterSample.dll
+D:\Project\New folder (2)\AdapterSample\AdapterSample\obj\Debug\net8.0\refint\AdapterSample.dll
+D:\Project\New folder (2)\AdapterSample\AdapterSample\obj\Debug\net8.0\AdapterSample.pdb
+D:\Project\New folder (2)\AdapterSample\AdapterSample\obj\Debug\net8.0\AdapterSample.genruntimeconfig.cache
+D:\Project\New folder (2)\AdapterSample\AdapterSample\obj\Debug\net8.0\ref\AdapterSample.dll

@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\New folder (2)\\IteratorUml\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C30510A-74AA-4A1B-81C6-490858B85085}|IteratorUml\\IteratorUml.csproj|d:\\project\\new folder (2)\\iteratoruml\\iteratoruml\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C30510A-74AA-4A1B-81C6-490858B85085}|IteratorUml\\IteratorUml.csproj|solutionrelative:iteratoruml\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C30510A-74AA-4A1B-81C6-490858B85085}|IteratorUml\\IteratorUml.csproj|d:\\project\\new folder (2)\\iteratoruml\\iteratoruml\\iterators\\iiterator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C30510A-74AA-4A1B-81C6-490858B85085}|IteratorUml\\IteratorUml.csproj|solutionrelative:iteratoruml\\iterators\\iiterator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IIterator.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\IteratorUml\\IteratorUml\\Iterators\\IIterator.cs",
+              "RelativeDocumentMoniker": "IteratorUml\\Iterators\\IIterator.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\IteratorUml\\IteratorUml\\Iterators\\IIterator.cs",
+              "RelativeToolTip": "IteratorUml\\Iterators\\IIterator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T12:46:43.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\New folder (2)\\IteratorUml\\IteratorUml\\Program.cs",
+              "RelativeDocumentMoniker": "IteratorUml\\Program.cs",
+              "ToolTip": "D:\\Project\\New folder (2)\\IteratorUml\\IteratorUml\\Program.cs",
+              "RelativeToolTip": "IteratorUml\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T12:37:08.867Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

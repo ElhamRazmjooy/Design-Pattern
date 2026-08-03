@@ -1,0 +1,14 @@
+D:\Project\New folder (2)\AbstractFactoryUml\AbstractFactoryUml\bin\Debug\net8.0\AbstractFactoryUml.exe
+D:\Project\New folder (2)\AbstractFactoryUml\AbstractFactoryUml\bin\Debug\net8.0\AbstractFactoryUml.deps.json
+D:\Project\New folder (2)\AbstractFactoryUml\AbstractFactoryUml\bin\Debug\net8.0\AbstractFactoryUml.runtimeconfig.json
+D:\Project\New folder (2)\AbstractFactoryUml\AbstractFactoryUml\bin\Debug\net8.0\AbstractFactoryUml.dll
+D:\Project\New folder (2)\AbstractFactoryUml\AbstractFactoryUml\bin\Debug\net8.0\AbstractFactoryUml.pdb
+D:\Project\New folder (2)\AbstractFactoryUml\AbstractFactoryUml\obj\Debug\net8.0\AbstractFactoryUml.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\New folder (2)\AbstractFactoryUml\AbstractFactoryUml\obj\Debug\net8.0\AbstractFactoryUml.AssemblyInfoInputs.cache
+D:\Project\New folder (2)\AbstractFactoryUml\AbstractFactoryUml\obj\Debug\net8.0\AbstractFactoryUml.AssemblyInfo.cs
+D:\Project\New folder (2)\AbstractFactoryUml\AbstractFactoryUml\obj\Debug\net8.0\AbstractFactoryUml.csproj.CoreCompileInputs.cache
+D:\Project\New folder (2)\AbstractFactoryUml\AbstractFactoryUml\obj\Debug\net8.0\AbstractFactoryUml.dll
+D:\Project\New folder (2)\AbstractFactoryUml\AbstractFactoryUml\obj\Debug\net8.0\refint\AbstractFactoryUml.dll
+D:\Project\New folder (2)\AbstractFactoryUml\AbstractFactoryUml\obj\Debug\net8.0\AbstractFactoryUml.pdb
+D:\Project\New folder (2)\AbstractFactoryUml\AbstractFactoryUml\obj\Debug\net8.0\AbstractFactoryUml.genruntimeconfig.cache
+D:\Project\New folder (2)\AbstractFactoryUml\AbstractFactoryUml\obj\Debug\net8.0\ref\AbstractFactoryUml.dll
